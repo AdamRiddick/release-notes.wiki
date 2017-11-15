@@ -1,5 +1,8 @@
 Welcome to the release-notes wiki!
 
+# Changes
+* 1.0.0 - Initial Release
+
 # Getting Started
 Release Notes is a VSTS extension which generates release notes based on the changes that have occurred from the build artifacts from the last release to the current release, base on successful deployment of the environment the task is placed within (unless overridden.)
 
