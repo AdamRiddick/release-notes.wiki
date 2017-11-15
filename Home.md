@@ -24,9 +24,10 @@ Release Notes is a VSTS extension which generates release notes based on the cha
 
 * Output Variable Name - The release variable name you have created to store the output of the generated release notes. This value can then be used in later release tasks, such as to email the content.
 
-# Caveats
+# Things you should know
 * The release message is the first line of the check-in or commit message - Any additional input will be stripped.
 * If you release message does not end in a full stop, one is added.
+* This task will log a lot of information to the release logs, if you report an error be sure to include the entire log, after removing sensitive information.
 
 # Credits
 <div>Icons made by <a href="https://www.flaticon.com/authors/anton-saputro" title="Anton Saputro">Anton Saputro</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a> is licensed by <a href="http://creativecommons.org/licenses/by/3.0/" title="Creative Commons BY 3.0" target="_blank">CC 3.0 BY</a></div>
