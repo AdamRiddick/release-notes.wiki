@@ -2,6 +2,7 @@ Welcome to the release-notes wiki!
 
 # Changes
 * 1.0.0 - Initial Release
+* 1.1.0 - Introduced email output, base64 encoded variable output
 
 # Getting Started
 Release Notes is a VSTS extension which generates release notes based on the changes that have occurred from the build artifacts from the last release to the current release, base on successful deployment of the environment the task is placed within (unless overridden.)
@@ -25,12 +26,13 @@ Release Notes is a VSTS extension which generates release notes based on the cha
 
 * Output File Path - The file path, relative to the build agent, where the generated release note output should be saved. Release variables may be used in the path to dynamically create the release note files. The build agent must have write access to the location.
 
-* Output Variable Name - The release variable name you have created to store the output of the generated release notes. This value can then be used in later release tasks, such as to email the content.
+* Output Variable Name - The release variable name you have created to store the output of the generated release notes. This value can then be used in later release tasks. Be aware the variable value will be base64 encoded, as VSTS does not support multi-line variables. The value can be decoded before being used.
 
 # Things you should know
 * The release message is the first line of the check-in or commit message - Any additional input will be stripped.
 * If you release message does not end in a full stop, one is added.
 * This task will log a lot of information to the release logs, if you report an error be sure to include the entire log, after removing sensitive information.
+* If an email subject is not provided, it will be set to: Release Notes For Release [ReleaseName]
 
 # Credits
 <div>Icons made by <a href="https://www.flaticon.com/authors/anton-saputro" title="Anton Saputro">Anton Saputro</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a> is licensed by <a href="http://creativecommons.org/licenses/by/3.0/" title="Creative Commons BY 3.0" target="_blank">CC 3.0 BY</a></div>
